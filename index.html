@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anthony Bespoke Tailor</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter', sans-serif;
+background:#0a0a0a;
+color:#fff;
+}
+
+h1,h2,h3{
+font-family:'Playfair Display', serif;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+/* NAVBAR */
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav h2{
+color:#d4af37;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav ul li:hover{
+color:#d4af37;
+cursor:pointer;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1593032465175-481ac7f401a0') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.6);
+padding:40px;
+border-radius:10px;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero p{
+margin-bottom:30px;
+opacity:0.8;
+}
+
+.btn{
+padding:12px 28px;
+background:#d4af37;
+color:#000;
+border:none;
+cursor:pointer;
+transition:0.3s;
+font-weight:500;
+}
+
+.btn:hover{
+background:#fff;
+}
+
+/* SECTION */
+section{
+padding:80px 60px;
+text-align:center;
+}
+
+.section-title{
+font-size:32px;
+margin-bottom:20px;
+}
+
+.section-sub{
+opacity:0.7;
+margin-bottom:40px;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#111;
+padding:30px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* WHY */
+.why .card{
+border:1px solid #222;
+}
+
+/* PROCESS */
+.process .step{
+margin-bottom:20px;
+}
+
+/* GALLERY */
+.gallery img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* TESTIMONIAL */
+.testimonial{
+font-style:italic;
+opacity:0.9;
+}
+
+/* CTA */
+.cta{
+background:#111;
+}
+
+.cta h2{
+margin-bottom:20px;
+}
+
+/* CONTACT */
+.contact p{
+margin:10px 0;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+font-size:14px;
+opacity:0.6;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+nav{
+padding:20px;
+}
+.hero h1{
+font-size:32px;
+}
+}
+.demo-banner{
+width:100%;
+background:#d4af37;
+color:#000;
+text-align:center;
+padding:8px;
+font-size:14px;
+position:fixed;
+top:0;
+z-index:2000;
+}
+</style>
+</head>
+
+<body>
+<div class="demo-banner">This is a demo website</div>
+<!-- NAV -->
+<nav>
+<h2>Anthony Bespoke</h2>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<div class="hero-content">
+<h1>Crafted to Fit. Designed to Impress.</h1>
+<p>Experience the art of bespoke tailoring with precision, elegance, and individuality.</p>
+<a href="https://wa.me/919999999999" target="_blank">
+<button class="btn">Book Your Consultation</button>
+</a>
+</div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 class="section-title">About Us</h2>
+<p class="section-sub">
+At Anthony Bespoke Tailor, we redefine elegance through precision craftsmanship and personalized design. Every stitch reflects luxury, individuality, and timeless sophistication.
+</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+<div class="grid">
+<div class="card">
+<h3>Bespoke Suits</h3>
+<p>Handcrafted suits tailored perfectly to your body and style.</p>
+</div>
+<div class="card">
+<h3>Custom Shirts</h3>
+<p>Premium fabrics with flawless fitting and detailing.</p>
+</div>
+<div class="card">
+<h3>Wedding Wear</h3>
+<p>Luxury outfits designed for your most important occasions.</p>
+</div>
+<div class="card">
+<h3>Alterations</h3>
+<p>Expert adjustments ensuring the perfect final fit.</p>
+</div>
+</div>
+</section>
+
+<!-- WHY -->
+<section class="why">
+<h2 class="section-title">Why Choose Us</h2>
+<div class="grid">
+<div class="card">Perfect Fit Guarantee</div>
+<div class="card">Premium Fabrics</div>
+<div class="card">Personalized Experience</div>
+<div class="card">Expert Craftsmanship</div>
+</div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+<h2 class="section-title">Our Process</h2>
+<div class="grid">
+<div class="card">Consultation</div>
+<div class="card">Fabric Selection</div>
+<div class="card">Measurements</div>
+<div class="card">Final Fitting</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery">
+<h2 class="section-title">Our Work</h2>
+<div class="grid">
+<img src="https://i.postimg.cc/RCwmhGj7/web-image-10.jpg">
+<img src="https://i.postimg.cc/hv8RYP9C/web-image-2.jpg">
+<img src="https://i.postimg.cc/BZ23bNdK/web-remove.jpg">
+<img src="https://i.postimg.cc/sf5zxKtp/web-remove-2.jpg">
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+<h2 class="section-title">What Clients Say</h2>
+<div class="grid">
+<div class="card testimonial">“Absolutely the best tailoring experience I’ve ever had.”</div>
+<div class="card testimonial">“Perfect fit, premium fabrics, and unmatched elegance.”</div>
+<div class="card testimonial">“Felt like royalty wearing my bespoke suit.”</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+<h2>Your Perfect Suit Awaits</h2>
+<a href="https://wa.me/919999999999" target="_blank">
+<button class="btn">Book on WhatsApp</button>
+</a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+<h2 class="section-title">Contact Us</h2>
+<p>📞 +91 99999 99999</p>
+<p>📍 Your City, India</p>
+<a href="https://wa.me/919999999999" target="_blank">
+<button class="btn">Chat on WhatsApp</button>
+</a>
+</section>
+
+<footer>
+© 2026 Anthony Bespoke Tailor. All rights reserved.
+</footer>
+
+</body>
+</html>
